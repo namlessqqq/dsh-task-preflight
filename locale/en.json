@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Task preflight",
+    "description": "Registers the task-preflight skill and adds an always-on reminder to scout installed and external skills, tools, MCP servers and domain practices before non-trivial work."
+  }
+}

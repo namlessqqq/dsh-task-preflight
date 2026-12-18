@@ -1,0 +1,51 @@
+{
+  "name": "dsh-task-preflight",
+  "version": "0.1.0",
+  "description": "Task preflight for DeepSeek Harness: an always-on reminder plus the task-preflight skill for scouting local and external skills, tools, MCP servers and domain practices before non-trivial work.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skill",
+    "locale",
+    "test",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/plugin.test.mjs"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.2"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "agent-skills",
+    "task-preflight",
+    "tool-discovery",
+    "mcp"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/namlessqqq/dsh-task-preflight.git"
+  },
+  "homepage": "https://github.com/namlessqqq/dsh-task-preflight#readme",
+  "bugs": {
+    "url": "https://github.com/namlessqqq/dsh-task-preflight/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
